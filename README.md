@@ -31,13 +31,15 @@ For parents: the bridge lets Claude read and change whatever game is open in Stu
 
 Plan on about 20 minutes the first time.
 
-**1. Install Roblox Studio.** Get it from [create.roblox.com](https://create.roblox.com). Open it and sign in.
+**1. Install Roblox Studio.** Get it from [create.roblox.com](https://create.roblox.com). Open it and sign in. The first time Studio opens, it may ask to use your microphone. "Don't Allow" is fine. The kit does not need it.
 
-**2. Install Claude Code.** Get it from [claude.com/claude-code](https://claude.com/claude-code). Sign in with the account that has the Pro plan.
+**2. Install Claude Code.** Get it from [claude.com/claude-code](https://claude.com/claude-code). Sign in with the account that has the Pro plan. If you install it from the Terminal app, read the last lines it prints. On many Macs it asks you to run one more line so the `claude` command works. Copy that line, paste it into Terminal and press Return. If you skip it, Terminal will say `command not found: claude` later.
 
 **3. Get this kit.** On this page, click the green **Code** button, then **Download ZIP**. Unzip it. Put the folder somewhere easy to find, like your Documents folder.
 
-**4. Turn on the bridge in Studio.** In Roblox Studio, open **Assistant**, click the **...** menu, then **Manage MCP Servers**. Turn on **Enable Studio as MCP server**.
+**4. Turn on the bridge in Studio.** Open any game in Studio (the Mini Army TD example works, see the end of this page). At the bottom right of the Studio window it says **MCP off**. Click it. A settings window opens on **MCP Servers**. Turn on **Enable Studio as MCP server**. The bottom right now says **MCP Ready**. If you don't see "MCP off", open **Assistant**, click the **...** menu, then **Manage MCP Servers**.
+
+For parents: when you turn the bridge on, a second switch under **Data access** may turn on with it. That one shares your prompts with Roblox to improve Studio. The kit does not need it. You can turn it off.
 
 **5. Connect Claude Code to the bridge.** Pick one way.
 
@@ -54,13 +56,13 @@ To check that it worked, run this. You should see `Roblox_Studio` with the word 
 claude mcp list
 ```
 
-**6. Start a new Claude Code session in the kit folder.** Open Claude Code and choose the kit folder as your project. Keep Roblox Studio open. The first time, Claude asks if you trust this folder. Say yes, or the kit's commands will not load. This step matters: Claude only finds the bridge when a session starts. If you turned the bridge on after you opened Claude, close the session and start a new one.
+**6. Start a new Claude Code session in the kit folder.** Open Claude Code and choose the kit folder as your project. Keep Roblox Studio open. The first time, Claude asks if you trust this folder. It warns that the folder lets Claude use the Studio bridge and run a small check script without asking each time. That is how the kit is meant to work. Say yes, or the kit's commands will not load. This step matters: Claude only finds the bridge when a session starts. If you turned the bridge on after you opened Claude, close the session and start a new one.
 
 Then type this to Claude:
 
 > Check that you can see Roblox Studio, and that python3 works on this computer. Tell me what is missing.
 
-**7. Optional: the extra tools.** The kit can also use Rojo (sends your changes into Studio as you go) and selene (finds code mistakes before you test). You can skip these on day one. The kit builds games without them. When you want them, ask Claude: "Help me install Rokit and the tools in rokit.toml." The first time, Claude will ask for your OK before it runs each new kind of command. That is normal.
+**7. Optional: the extra tools.** The kit can also use Rojo (sends your changes into Studio as you go) and selene (finds code mistakes before you test). You can skip these on day one. The kit builds games without them. When you want them, ask Claude: "Help me install Rokit and the tools in rokit.toml." The first time, Claude will ask for your OK before it runs each new kind of command. That is normal. Then quit Studio and open your game again. A Rojo box may pop up asking to connect. Click **Connect**, then **Accept**. If no box shows up, use **Plugins**, **Rojo**, **Connect**.
 
 ## Your first game in an hour
 

@@ -1,0 +1,49 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/build_place.py:*)",
+      "Bash(python3 tools/games.py:*)",
+      "Bash(python3 tools/studio_mcp.py:*)",
+      "Bash(rojo build:*)",
+      "Bash(rojo serve:*)",
+      "Bash(rojo sourcemap:*)",
+      "Bash(selene:*)",
+      "Bash(stylua --check:*)",
+      "Bash(luau-lsp analyze:*)",
+      "mcp__Roblox_Studio__list_roblox_studios",
+      "mcp__Roblox_Studio__get_studio_state",
+      "mcp__Roblox_Studio__get_console_output",
+      "mcp__Roblox_Studio__start_stop_play",
+      "mcp__Roblox_Studio__execute_luau",
+      "mcp__Roblox_Studio__screen_capture",
+      "mcp__Roblox_Studio__script_read",
+      "mcp__Roblox_Studio__script_search",
+      "mcp__Roblox_Studio__script_grep",
+      "mcp__Roblox_Studio__multi_edit",
+      "mcp__Roblox_Studio__search_game_tree",
+      "mcp__Roblox_Studio__inspect_instance",
+      "mcp__Roblox_Studio__character_navigation",
+      "mcp__Roblox_Studio__user_keyboard_input",
+      "mcp__Roblox_Studio__user_mouse_input"
+    ],
+    "ask": [
+      "mcp__Roblox_Studio__save_place",
+      "mcp__Roblox_Studio__insert_asset",
+      "mcp__Roblox_Studio__open_cloud_invoke",
+      "mcp__Roblox_Studio__submit_feedback"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/tools/hooks/unsaved_work_warning.sh 2>/dev/null || true",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

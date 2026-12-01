@@ -1,0 +1,10 @@
+{
+  "name": "NewGame",
+  "title": "New Game",
+  "pitch": "",
+  "genre": "",
+  "version": "0.1.0",
+  "status": "in-development",
+  "created": "YYYY-MM-DD",
+  "roblox": { "universeId": null, "placeId": null, "url": null }
+}

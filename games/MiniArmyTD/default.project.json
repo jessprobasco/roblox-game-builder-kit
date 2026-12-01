@@ -1,0 +1,35 @@
+{
+  "name": "MiniArmyTD",
+  "servePlaceIds": null,
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Config": { "$path": "src/Config.lua" },
+      "ModelBuilder": { "$path": "src/ModelBuilder.lua" }
+    },
+    "ServerScriptService": {
+      "GameServer": { "$path": "src/GameServer.server.lua" }
+    },
+    "StarterPlayer": {
+      "$properties": { "CameraMaxZoomDistance": 300 },
+      "StarterPlayerScripts": {
+        "ClientUI": { "$path": "src/ClientUI.client.lua" }
+      }
+    },
+    "Workspace": {
+      "$properties": { "StreamingEnabled": false },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [8, 1, 8],
+          "CFrame": { "CFrame": { "position": [0, 0.5, 0], "orientation": [[1, 0, 0], [0, 1, 0], [0, 0, 1]] } },
+          "Color": [1, 0.7843, 0.2353],
+          "Material": "Concrete",
+          "TopSurface": "Smooth",
+          "BottomSurface": "Smooth"
+        }
+      }
+    }
+  }
+}
